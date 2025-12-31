@@ -1,0 +1,31 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="src\tutoFiveM.cpp" />
+    <ClCompile Include="ext\ImGui 1.90\imgui.cpp" />
+    <ClCompile Include="ext\ImGui 1.90\imgui_demo.cpp" />
+    <ClCompile Include="ext\ImGui 1.90\imgui_draw.cpp" />
+    <ClCompile Include="ext\ImGui 1.90\imgui_impl_dx11.cpp" />
+    <ClCompile Include="ext\ImGui 1.90\imgui_impl_win32.cpp" />
+    <ClCompile Include="ext\ImGui 1.90\imgui_tables.cpp" />
+    <ClCompile Include="ext\ImGui 1.90\imgui_widgets.cpp" />
+    <ClCompile Include="src\overlay.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="ext\SimpleMath.h" />
+    <ClInclude Include="src\strucs.h" />
+    <ClInclude Include="ext\ImGui 1.90\imconfig.h" />
+    <ClInclude Include="ext\ImGui 1.90\imgui.h" />
+    <ClInclude Include="ext\ImGui 1.90\imgui_impl_dx11.h" />
+    <ClInclude Include="ext\ImGui 1.90\imgui_impl_win32.h" />
+    <ClInclude Include="ext\ImGui 1.90\imgui_internal.h" />
+    <ClInclude Include="ext\ImGui 1.90\imstb_rectpack.h" />
+    <ClInclude Include="ext\ImGui 1.90\imstb_textedit.h" />
+    <ClInclude Include="ext\ImGui 1.90\imstb_truetype.h" />
+    <ClInclude Include="src\mem.h" />
+    <ClInclude Include="src\overlay.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="ext\SimpleMath.inl" />
+  </ItemGroup>
+</Project>
